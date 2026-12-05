@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-09-05T23:10:46.916123+00:00",
-    "status": "failed",
-    "error": "Groq ranking call failed",
-    "chosen": null,
-    "trend_context": [],
-    "variants": [],
-    "feedback": [],
-    "sources": [
-      {
-        "name": "GameSpot",
-        "count": 30,
-        "ok": true
-      },
-      {
-        "name": "GameRant",
-        "count": 22,
-        "ok": true
-      },
-      {
-        "name": "PC Gamer",
-        "count": 50,
-        "ok": true
-      },
-      {
-        "name": "PCGamesN",
-        "count": 75,
-        "ok": true
-      }
-    ],
-    "services": {
-      "youtube_trends": {
-        "count": 28
-      },
-      "groq_ranker": {
-        "ok": false
-      }
-    },
-    "feedback_collected": 0
-  },
-  {
     "date": "2026-09-06T23:01:58.270705+00:00",
     "status": "failed",
     "error": "Groq ranking call failed",
@@ -3592,6 +3552,46 @@
     "services": {
       "youtube_trends": {
         "count": 28
+      },
+      "groq_ranker": {
+        "ok": false
+      }
+    },
+    "feedback_collected": 0
+  },
+  {
+    "date": "2026-12-05T02:59:45.985235+00:00",
+    "status": "failed",
+    "error": "Groq ranking call failed",
+    "chosen": null,
+    "trend_context": [],
+    "variants": [],
+    "feedback": [],
+    "sources": [
+      {
+        "name": "GameSpot",
+        "count": 30,
+        "ok": true
+      },
+      {
+        "name": "GameRant",
+        "count": 22,
+        "ok": true
+      },
+      {
+        "name": "PC Gamer",
+        "count": 50,
+        "ok": true
+      },
+      {
+        "name": "PCGamesN",
+        "count": 75,
+        "ok": true
+      }
+    ],
+    "services": {
+      "youtube_trends": {
+        "count": 29
       },
       "groq_ranker": {
         "ok": false
